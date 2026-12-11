@@ -485,3 +485,7 @@ $RECYCLE.BIN/
 *.db
 *.db-shm
 *.db-wal
+# Project-specific
+*.db
+*.db-shm
+*.db-wal
